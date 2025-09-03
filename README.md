@@ -13,8 +13,7 @@ daily security events across enterprise environments.
 
 ## 🚨 Threat Hunting and Security Operations
 
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
-
+- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/tazifor23/threat-hunting-scenario-tor-/tree/main)**
 <hr/>
 
 ## 🤳 Connect With Me
